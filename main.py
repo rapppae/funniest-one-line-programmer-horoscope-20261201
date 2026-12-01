@@ -1,9 +1,9 @@
 """Entry for make.fun bounty "Funniest One-Line Programmer Horoscope".
-Entry text (draft v1): The stars predict your PR will be approved by someone who read only the title, then reverted by someone who read all of it.
+Entry text (revised v2): Your horoscope: today a teammate merges your PR without reading it, and git blame will carry your name into the next decade.
 Limit: 1-159 characters (under 160). No trailing newline is written.
 """
 import os
-ENTRY = "The stars predict your PR will be approved by someone who read only the title, then reverted by someone who read all of it."
+ENTRY = "Your horoscope: today a teammate merges your PR without reading it, and git blame will carry your name into the next decade."
 def main():
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
